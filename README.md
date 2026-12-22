@@ -78,6 +78,11 @@ I'm a third-year Business Information Technology student (BBA) at Jamk Universit
   </tr>
 </table>
 
+## AWS training
+
+<a href="https://www.credly.com/badges/15f78939-f404-4c59-8432-81432719b9ab/public_url"><img src="./badges/aws-generative-ai-foundations.png" width="140" alt="AWS Academy Graduate: Generative AI Foundations" title="AWS Academy Graduate: Generative AI Foundations" /></a>
+<a href="https://www.credly.com/badges/74903223-0047-4d71-a877-250ae272c38e/public_url"><img src="./badges/aws-cloud-foundations.png" width="140" alt="AWS Academy Graduate: Cloud Foundations" title="AWS Academy Graduate: Cloud Foundations" /></a>
+
 ## Projects
 
 | Project | What it is | Built with |
