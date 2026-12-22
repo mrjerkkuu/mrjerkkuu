@@ -2,6 +2,14 @@
 
 I'm a third-year Business Information Technology student (BBA) at Jamk University of Applied Sciences in Finland. I build web and mobile apps, from the user interface to the database.
 
+## Projects
+
+| Project | What it is | Built with |
+| :-- | :-- | :-- |
+| **[Language Learner](https://github.com/mrjerkkuu/Language_learner)** | Swedish and English practice app with spaced repetition and user accounts | React, Fastify, Prisma, SQLite |
+| **[Flowstate](https://github.com/jamktiko/Flowstate)** | Task management app with a calendar and notifications, built by a team of four | Angular, Node.js, MongoDB, AWS Cognito |
+| **[From Prompt to Project](https://github.com/mrjerkkuu/promptista-projektiksi)** | Beginner's guide to Claude Code ([live site](https://mrjerkkuu.github.io/promptista-projektiksi/#/en)) | React, TypeScript, MDX |
+
 ## Skills
 
 <table>
@@ -82,11 +90,3 @@ I'm a third-year Business Information Technology student (BBA) at Jamk Universit
 
 <a href="https://www.credly.com/badges/15f78939-f404-4c59-8432-81432719b9ab/public_url"><img src="./badges/aws-generative-ai-foundations.png" width="140" alt="AWS Academy Graduate: Generative AI Foundations" title="AWS Academy Graduate: Generative AI Foundations" /></a>
 <a href="https://www.credly.com/badges/74903223-0047-4d71-a877-250ae272c38e/public_url"><img src="./badges/aws-cloud-foundations.png" width="140" alt="AWS Academy Graduate: Cloud Foundations" title="AWS Academy Graduate: Cloud Foundations" /></a>
-
-## Projects
-
-| Project | What it is | Built with |
-| :-- | :-- | :-- |
-| **[Language Learner](https://github.com/mrjerkkuu/Language_learner)** | Swedish and English practice app with spaced repetition and user accounts | React, Fastify, Prisma, SQLite |
-| **[Flowstate](https://github.com/jamktiko/Flowstate)** | Task management app with a calendar and notifications, built by a team of four | Angular, Node.js, MongoDB, AWS Cognito |
-| **[From Prompt to Project](https://github.com/mrjerkkuu/promptista-projektiksi)** | Beginner's guide to Claude Code ([live site](https://mrjerkkuu.github.io/promptista-projektiksi/#/en)) | React, TypeScript, MDX |
