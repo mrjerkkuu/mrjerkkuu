@@ -74,8 +74,9 @@ I'm a third-year Business Information Technology student (BBA) at Jamk Universit
       <img src="https://skillicons.dev/icons?i=aws" width="44" height="44" alt="AWS" title="AWS" />
       <img src="./icons/upcloud.svg" width="44" height="44" alt="UpCloud" title="UpCloud" />
       <img src="https://skillicons.dev/icons?i=supabase" width="44" height="44" alt="Supabase" title="Supabase" />
+      <img src="https://skillicons.dev/icons?i=firebase" width="44" height="44" alt="Firebase" title="Firebase" />
       <img src="https://skillicons.dev/icons?i=git" width="44" height="44" alt="Git" title="Git" />
-      <br><sub>Docker · GitHub Actions · AWS · UpCloud · Supabase · Git</sub>
+      <br><sub>Docker · GitHub Actions · AWS · UpCloud · Supabase · Firebase · Git</sub>
     </td>
   </tr>
   <tr>
