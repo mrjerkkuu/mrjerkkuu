@@ -14,17 +14,24 @@ I'm a third-year Business Information Technology student (BBA) at Jamk Universit
 
 <table>
   <tr>
-    <td><b>Frontend</b></td>
+    <td><b>Languages</b></td>
     <td>
       <img src="https://skillicons.dev/icons?i=ts" width="44" height="44" alt="TypeScript" title="TypeScript" />
       <img src="https://skillicons.dev/icons?i=js" width="44" height="44" alt="JavaScript" title="JavaScript" />
+      <img src="https://skillicons.dev/icons?i=cs" width="44" height="44" alt="C#" title="C#" />
+      <br><sub>TypeScript · JavaScript · C#</sub>
+    </td>
+  </tr>
+  <tr>
+    <td><b>Frontend</b></td>
+    <td>
       <img src="https://skillicons.dev/icons?i=html" width="44" height="44" alt="HTML" title="HTML" />
       <img src="https://skillicons.dev/icons?i=css" width="44" height="44" alt="CSS" title="CSS" />
       <img src="https://skillicons.dev/icons?i=react" width="44" height="44" alt="React" title="React" />
       <img src="https://skillicons.dev/icons?i=angular" width="44" height="44" alt="Angular" title="Angular" />
       <img src="https://skillicons.dev/icons?i=svelte" width="44" height="44" alt="Svelte" title="Svelte" />
       <img src="https://skillicons.dev/icons?i=tailwind" width="44" height="44" alt="Tailwind CSS" title="Tailwind CSS" />
-      <br><sub>TypeScript · JavaScript · HTML · CSS · React · Angular · Svelte · Tailwind CSS</sub>
+      <br><sub>HTML · CSS · React · Angular · Svelte · Tailwind CSS</sub>
     </td>
   </tr>
   <tr>
